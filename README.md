@@ -1,7 +1,7 @@
 # Digital Literacy & AI Portfolio
 
 ## About Me
-I'm Bon, a first-year foundation-year STEM student at CADT in Phnom Penh.
+I'm Bon, a first-year STEM student at CADT.
 
 ## What I Learned
 - AI tools for Research and Learning
@@ -15,7 +15,7 @@ I'm Bon, a first-year foundation-year STEM student at CADT in Phnom Penh.
 * **Claude:** Help explain and check code.
 
 ## Contact
-bonnaka.than@student.cadt.edu.kh
+@bonnnnnnnnnnnnn
 <!--
 **thanbonnaka-cyber/thanbonnaka-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
