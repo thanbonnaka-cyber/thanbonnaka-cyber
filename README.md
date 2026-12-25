@@ -25,7 +25,7 @@ I'm Bon, a first-year STEM student at CADT.
 | Tuesday | Practice AI tools |
 | Wednesday | Learn GitHub |
 | Thursday | Practice coding |
-| Friday | Review lessons |
+| Friday | Chill |
 
 # ផតហ្វូលីយ៉ូ (Portfolio) អក្ខរកម្មឌីជីថល និងបញ្ញាសិប្បនិម្មិត (AI)
 
